@@ -17,7 +17,7 @@ Returns a list of video game platforms. Use it to get platform IDs for filtering
 
 ## Quick start
 
-Every request needs your API key in the key query parameter. You can obtain the API key on the https://rawg.io/apidocs website.
+Every request needs your API key in the key query parameter. You can get the API key on the https://rawg.io/apidocs website.
 
 ```bash
 curl "https://api.rawg.io/api/platforms?key=YOUR_API_KEY&page_size=2"
