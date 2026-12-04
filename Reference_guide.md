@@ -2,7 +2,7 @@
 
 ## **Overview**
 
-The page describes one endpoint of the RAWG Video Games Database API: `GET /platforms`. Every fact here comes from real requests and from RAWG's public API schema. This is an unofficial sample with data provided by [RAWG](https://rawg.io/apidocs).
+The page describes one endpoint of the RAWG Video Games Database API: `GET /platforms`. This is an unofficial sample with data provided by [RAWG](https://rawg.io/apidocs).
 
 **Base URL:** `https://api.rawg.io/api`. 
 
