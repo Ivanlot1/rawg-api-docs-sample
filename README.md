@@ -12,20 +12,21 @@ Returns a list of video game platforms. Use it to get platform IDs for filtering
 
 ## View the API reference
 
-- Interactive: [SwaggerHub]https://app.swaggerhub.com/apis/none-1fb/API_for_portfolio/1.0.1   
+- Interactive: [SwaggerHub](https://app.swaggerhub.com/apis/none-1fb/API_for_portfolio/1.0.1) 
 - Source: [`openapi.yaml`](openapi.yaml)
 
 ## Quick start
 
 Every request needs your API key in the key query parameter. You can get the API key on the https://rawg.io/apidocs website.
 
+To run the endpoint, do the following:
+1. Get the API key on the https://rawg.io/apidocs website.
+2. Open Terminal and paste the command shown below.
 ```bash
 curl "https://api.rawg.io/api/platforms?key=YOUR_API_KEY&page_size=2"
 ```
-1. Get the API key on the https://rawg.io/apidocs website.
-2. Open Terminal and paste the command shown above.
 3. Replace YOUR_API_KEY with your key.
-4. Run the command
+4. Run the command.
 
 ## How this was made
 
