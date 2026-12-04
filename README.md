@@ -22,6 +22,10 @@ Every request needs your API key in the key query parameter. You can get the API
 ```bash
 curl "https://api.rawg.io/api/platforms?key=YOUR_API_KEY&page_size=2"
 ```
+1. Get the API key on the https://rawg.io/apidocs website.
+2. Open Terminal and paste the command shown above.
+3. Replace YOUR_API_KEY with your key.
+4. Run the command
 
 ## How this was made
 
