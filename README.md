@@ -19,14 +19,14 @@ Returns a list of video game platforms. Use it to get platform IDs for filtering
 
 Every request needs your API key in the key query parameter. You can get the API key on the https://rawg.io/apidocs website.
 
-To run the endpoint, do the following:
-1. Get the API key on the https://rawg.io/apidocs website.
-2. Open Terminal and paste the command shown below.
+To send your first request:
+1. Open Terminal and paste the command shown below.
 ```bash
 curl "https://api.rawg.io/api/platforms?key=YOUR_API_KEY&page_size=2"
 ```
-3. Replace YOUR_API_KEY with your key.
-4. Run the command.
+2. Replace ``YOUR_API_KEY`` with your key.
+3. Run the command.
+You get a JSON response with the first two platforms. For all parameters and response fields, see the [API reference](openapi.yaml).
 
 ## How this was made
 
