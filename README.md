@@ -13,6 +13,7 @@ A sample of API reference documentation for the RAWG Video Games Database API, c
 
 ## View the API reference
 
+- Reference Guide: [Test](Reference_guide.md)
 - Interactive: [SwaggerHub](https://app.swaggerhub.com/apis/none-1fb/API_for_portfolio/1.0.1)
 - Source: [`openapi.yaml`](openapi.yaml)
 
