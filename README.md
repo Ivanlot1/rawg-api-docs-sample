@@ -37,8 +37,7 @@ You get a JSON response with the first two platforms. For all parameters and res
 
 1. **Explored the API.** Sent requests to `GET /platforms` with Postman and studied the real responses.
 2. **Documented every field.** Each field in the reference is based on actual responses seen in Postman.
-3. **Marked what is not verified yet.** Open questions, such as error responses and which fields can be null, are marked `TODO verify` instead of being guessed.
-4. **Wrote the OpenAPI spec.** Described the endpoint in OpenAPI 3.0.3, validated it in SwaggerHub, and checked that the example matches the schema.
+3. **Wrote the OpenAPI spec.** Described the endpoint in OpenAPI 3.0.3, validated it in SwaggerHub, and checked that the example matches the schema.
 
 ## Tools
 
