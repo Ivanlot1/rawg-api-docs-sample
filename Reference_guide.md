@@ -57,7 +57,7 @@ The response lists the platforms. See each element of the response in the follow
 | `image` | String | Yes | URL of the platform image. |
 | `year_start` | Integer | Yes | Year the platform was released. |
 | `year_end` | Integer | Yes | Year the platform was discontinued.  |
-| `games` | Array | No | Short list of games for the platform. Not described in the RAWG schema; observed in responses. For more information about sub-elements of `games`, see [Games object](#games-object). |
+| `games` | Array | No | Short list of games for the platform. Not described in the RAWG schema; observed in responses. For more information about sub-elements of `games`, see [Games object]([API reference](Reference_guide.md).). |
 
 ##### Games object {#games-object}
 
