@@ -32,7 +32,7 @@ To send your first request:
 2. Replace `YOUR_API_KEY` with your key.
 3. Run the command.
 
-You get a JSON response with the first two platforms. For all parameters and response fields, see the [API reference](openapi.yaml).
+You get a JSON response with the first two platforms. For all parameters and response fields, see the [API reference](Reference_guide.md).
 
 ## How this was made
 
